@@ -34,6 +34,7 @@
         android:textSize="20sp"
         android:background="@drawable/rounded_corner"
         android:padding="18dp"
+            android:layout_marginHorizontal="10dp"
         android:inputType="text"
         android:id="@+id/login_input"
         android:layout_marginTop="32dp"/>
@@ -49,6 +50,7 @@
             android:padding="18dp"
             android:inputType="textPassword"
             android:id="@+id/senha_input"
+            android:layout_marginHorizontal="10dp"
             android:layout_marginTop="32dp"/>
 
         <Button
@@ -59,7 +61,9 @@
             android:textColor="@color/white"
             android:layout_marginTop="32dp"
             android:textSize="20sp"
-            android:id="@+id/login_btn"/>
+            android:id="@+id/login_btn"
+            android:layout_marginHorizontal="10dp"
+            android:layout_marginBottom="10dp"/>
 
         <TextView
             android:layout_width="wrap_content"
